@@ -1,0 +1,65 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Staff Directory</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- Search -->
+  <ion-searchbar
+    placeholder="Search staff..."
+    [(ngModel)]="searchText"
+    animated="true">
+  </ion-searchbar>
+
+  <!-- Department Filter -->
+  <ion-segment [(ngModel)]="selectedDept" value="all" class="dept-segment">
+    <ion-segment-button value="all">All</ion-segment-button>
+    <ion-segment-button value="admin">Admin</ion-segment-button>
+    <ion-segment-button value="hr">HR</ion-segment-button>
+    <ion-segment-button value="ops">Operations</ion-segment-button>
+  </ion-segment>
+
+  <!-- STAFF LIST -->
+  <ion-list lines="none" class="staff-list">
+    <ion-card
+      *ngFor="let staff of filteredStaff()"
+      class="staff-card">
+
+      <ion-item>
+        <ion-avatar slot="start">
+          <img [src]="staff.photo" />
+        </ion-avatar>
+
+        <ion-label>
+          <h2>{{ staff.name }}</h2>
+          <p>{{ staff.position }} • {{ staff.department | titlecase }}</p>
+        </ion-label>
+
+        <ion-badge
+          [color]="staff.status === 'online' ? 'success' : 'medium'">
+          {{ staff.status }}
+        </ion-badge>
+      </ion-item>
+
+      <ion-row class="staff-actions">
+        <ion-col>
+          <ion-button fill="outline" expand="block" size="small">
+            <ion-icon name="call-outline"></ion-icon>
+            Call
+          </ion-button>
+        </ion-col>
+
+        <ion-col>
+          <ion-button fill="outline" expand="block" size="small">
+            <ion-icon name="chatbubbles-outline"></ion-icon>
+            Message
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+    </ion-card>
+  </ion-list>
+
+</ion-content>

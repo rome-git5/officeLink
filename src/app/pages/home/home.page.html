@@ -1,0 +1,61 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Home</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="home-content">
+
+  <!-- Greeting Section -->
+  <div class="welcome-card">
+    <h2>Welcome Back!</h2>
+    <p>Your dashboard overview</p>
+  </div>
+
+  <!-- Quick Stats -->
+  <div class="stats-grid">
+    <ion-card class="stat-card">
+      <ion-icon name="people-circle-outline"></ion-icon>
+      <h3>42</h3>
+      <p>Staff Members</p>
+    </ion-card>
+
+    <ion-card class="stat-card">
+      <ion-icon name="notifications-outline"></ion-icon>
+      <h3>12</h3>
+      <p>Announcements</p>
+    </ion-card>
+  </div>
+
+  <!-- Quick Actions -->
+  <h4 class="section-title">Quick Actions</h4>
+
+  <div class="action-list">
+
+    <ion-card button routerLink="/announcement" class="action-card">
+      <ion-icon name="megaphone-outline"></ion-icon>
+      <div class="text">
+        <h3>Announcements</h3>
+        <p>View latest updates</p>
+      </div>
+    </ion-card>
+
+    <ion-card button routerLink="/staff" class="action-card">
+      <ion-icon name="id-card-outline"></ion-icon>
+      <div class="text">
+        <h3>Staff Directory</h3>
+        <p>Manage and view staff profiles</p>
+      </div>
+    </ion-card>
+
+    <ion-card button routerLink="/profile" class="action-card">
+      <ion-icon name="person-circle-outline"></ion-icon>
+      <div class="text">
+        <h3>My Profile</h3>
+        <p>Your personal information</p>
+      </div>
+    </ion-card>
+
+  </div>
+
+</ion-content>

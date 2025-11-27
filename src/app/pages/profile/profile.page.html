@@ -1,0 +1,60 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Your Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="profile-content">
+
+  <!-- Profile Card -->
+  <ion-card class="profile-card">
+    <ion-card-content>
+
+      <div class="avatar-section">
+        <ion-avatar class="avatar">
+          <img src="https://i.pravatar.cc/150" />
+        </ion-avatar>
+
+        <h2>{{ user.name }}</h2>
+        <p class="email">{{ user.email }}</p>
+      </div>
+
+    </ion-card-content>
+  </ion-card>
+
+  <!-- User Info Section -->
+  <ion-card class="info-card">
+    <ion-card-header>
+      <ion-card-title>Account Information</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="info-row">
+        <ion-icon name="person-outline"></ion-icon>
+        <span>Name: {{ user.name }}</span>
+      </div>
+
+      <div class="info-row">
+        <ion-icon name="mail-outline"></ion-icon>
+        <span>Email: {{ user.email }}</span>
+      </div>
+
+      <div class="info-row">
+        <ion-icon name="key-outline"></ion-icon>
+        <span>Role: {{ user.role || 'Staff' }}</span>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Actions -->
+  <ion-button expand="block" color="secondary" routerLink="/edit-profile" class="action-btn">
+    <ion-icon name="create-outline" slot="start"></ion-icon>
+    Edit Profile
+  </ion-button>
+
+  <ion-button expand="block" color="danger" (click)="logout()" class="action-btn">
+    <ion-icon name="log-out-outline" slot="start"></ion-icon>
+    Logout
+  </ion-button>
+
+</ion-content>

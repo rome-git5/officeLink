@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Announcements</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="announcement-content">
+
+  <!-- Page Header -->
+  <div class="top-section">
+    <h2>Latest Announcements</h2>
+
+    <ion-button routerLink="/add-announcement" shape="round" color="secondary" size="small">
+      <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+      Add New
+    </ion-button>
+  </div>
+
+  <!-- Announcement List -->
+  <div class="announcement-list">
+
+    <ion-card class="announcement-card" *ngFor="let item of announcements">
+      <div class="icon-block">
+        <ion-icon name="megaphone-outline"></ion-icon>
+      </div>
+
+      <div class="content-block">
+        <h3>{{ item.title }}</h3>
+        <p class="message">{{ item.message }}</p>
+        <p class="date">
+          <ion-icon name="calendar-outline"></ion-icon>
+          {{ item.date }}
+        </p>
+      </div>
+    </ion-card>
+
+  </div>
+
+</ion-content>

@@ -1,0 +1,85 @@
+.announcement-content {
+  padding: 20px;
+}
+
+/* Header section */
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+
+  h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  ion-button {
+    --border-radius: 20px;
+    font-weight: 600;
+  }
+}
+
+/* Announcement List */
+.announcement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.announcement-card {
+  display: flex;
+  padding: 18px;
+  border-radius: 18px;
+  align-items: flex-start;
+  gap: 15px;
+  transition: 0.18s ease-in-out;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  }
+}
+
+/* Icon */
+.icon-block {
+  background: var(--ion-color-light);
+  padding: 14px;
+  border-radius: 14px;
+
+  ion-icon {
+    font-size: 28px;
+    color: var(--ion-color-primary);
+  }
+}
+
+/* Announcement Content */
+.content-block {
+  flex: 1;
+
+  h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .message {
+    font-size: 14px;
+    margin: 0 0 8px;
+    color: #555;
+  }
+
+  .date {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: #777;
+
+    ion-icon {
+      font-size: 16px;
+    }
+  }
+}

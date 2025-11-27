@@ -1,0 +1,63 @@
+/* -----------------------------
+   Modern Animated Tab Buttons
+   ----------------------------- */
+
+.tabbar-modern ion-tab-button {
+  --color: #bddeba;
+  --color-selected: #5753cc;
+
+  transition: transform .25s ease, color .25s ease;
+  position: relative;
+}
+
+/* HOVER (Web/Desktop) */
+.tabbar-modern ion-tab-button:hover {
+  transform: translateY(-3px) scale(1.06);
+}
+
+/* SELECTED TAB */
+.tabbar-modern ion-tab-button.tab-selected {
+  transform: translateY(-6px) scale(1.1);
+}
+
+/* Icon animation */
+.tabbar-modern ion-tab-button ion-icon {
+  transition: transform .25s ease, opacity .25s ease;
+}
+
+/* Selected icon pulse */
+.tabbar-modern ion-tab-button.tab-selected ion-icon {
+  transform: scale(1.2);
+  opacity: 1;
+}
+
+/* Label animation */
+.tabbar-modern ion-tab-button ion-label {
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+/* Hover label lift */
+.tabbar-modern ion-tab-button:hover ion-label {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Glow ring behind selected tab (smooth, subtle) */
+.tabbar-modern ion-tab-button.tab-selected::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 34px;
+  height: 4px;
+  border-radius: 12px;
+  background: rgba(46, 124, 246, 0.4);
+  transform: translateX(-50%);
+  animation: glow .35s ease;
+}
+
+/* Glow fade animation */
+@keyframes glow {
+  from { opacity: 0; width: 8px; }
+  to   { opacity: 1; width: 34px; }
+}

@@ -1,0 +1,40 @@
+.staff-list {
+  margin: 12px;
+}
+
+.staff-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  margin-bottom: 18px;
+
+  ion-item {
+    --padding-start: 12px;
+    --padding-end: 12px;
+    --inner-padding-top: 8px;
+    --inner-padding-bottom: 8px;
+
+    h2 {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 13px;
+      opacity: .7;
+    }
+  }
+}
+
+.staff-actions {
+  padding: 0 12px 12px;
+
+  ion-button {
+    --border-radius: 12px;
+    --color: #2e7cf6;
+  }
+}
+
+.dept-segment {
+  margin: 8px 16px;
+  border-radius: 12px;
+}
